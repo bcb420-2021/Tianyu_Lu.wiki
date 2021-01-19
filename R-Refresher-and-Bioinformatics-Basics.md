@@ -3,7 +3,7 @@ Estimated time: 8hr
 
 Already went through most of _Basic course prep_ and _R basics_ in BCB441. Just review some important points below.
 
-Plagiarism  
+## Plagiarism  
 > Estimated time: 30min  
 > Actual time:  5min
 > Jan. 18, 2021  
