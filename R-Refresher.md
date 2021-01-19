@@ -52,11 +52,14 @@ Create with `data <- list(name="NoName", age=5)`
 Remember to use double brackets for indexing like `data[['name`]] <- "YesName"`  
 Apparently need to do `x[[1]][1]` for result of `strsplit()`  
 
-## R data frames
+## R subsetting
 > Estimated time: 20min  
 > Actual time:  5min
 > Jan. 18, 2021
 
 Sort by some entry: `data[order(data$size), ]`  
 Filter by substring: `data[grep("TATA", data$seq), ]`  
+
+## R plots
+`smoothScatter() and densCols` look great  
 
