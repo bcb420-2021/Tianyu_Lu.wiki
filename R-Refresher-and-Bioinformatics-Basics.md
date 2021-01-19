@@ -1,0 +1,27 @@
+Objective: go through the prep material for BCB420.  
+Estimated time: 8hr
+
+Already went through most of _Basic course prep_ and _R basics_ in BCB441. Just review some important points below.
+
+Plagiarism  
+> Estimated time: 30min  
+> Actual time:  5min
+> Jan. 18, 2021  
+
+* Basically, any code that's not yours, you need to cite (stackoverflow, vignettes, code from other courses(!))
+
+R vectors
+> Estimated time: 30min  
+> Actual time:  20min
+> Jan. 18, 2021 
+
+Use `typeof()`, `class()`, `mode()`  
+Vector elements must be of the same type  
+Can index like `A[c(1,2,1,2)]`  
+Omit indices 1 through 4 with `A[-(1:4)]`  
+Get odd elements with `A[c(T, F)]`  
+Can arbitrarily extend a vector like `A[7] <- "Seven"` even if `length(A) == 3` before, middle elements filled with `NA`  
+Be careful with `sample()` and `seq()` on single element ranges!  
+Reshape with `dim(A) <- c(2,3)`  
+`cbind(a, b, specialname=9:12)` names the third one column  
+Batch dimension for 3D matrices is the third dimension!  
