@@ -17,3 +17,18 @@ MBP1 search: 3766 protein sequences, mostly from E. coli...
 * Use quotes to force a phrase search  
 * Example search
     * horse[Organism] AND protein kinase a[Protein Name] AND 200:230[Sequence Length]
+
+## Data Integration
+> Estimated time: 1hr
+> Actual time:
+> Jan. 19, 2021
+
+Systematic name YER111C is Yeast fifth Right 111th open reading frame Crick (Wow!)   
+Ensembl integrates model organism genome data, access with BioMart  
+NCBI uses Entrez to "integrate" identifiers from different databases  
+`BIN-Data_integration.R` includes 
+*  Function to map RefSeq to UniProtKB identifiers
+*  Use `match` to find locations of entries in a table
+
+[biomaRt](https://bioconductor.org/packages/release/bioc/html/biomaRt.html)
+* 
