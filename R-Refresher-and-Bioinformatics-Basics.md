@@ -10,7 +10,7 @@ Already went through most of _Basic course prep_ and _R basics_ in BCB441. Just 
 
 * Basically, any code that's not yours, you need to cite (stackoverflow, vignettes, code from other courses(!))
 
-R vectors
+## R vectors
 > Estimated time: 30min  
 > Actual time:  20min
 > Jan. 18, 2021 
@@ -25,3 +25,21 @@ Be careful with `sample()` and `seq()` on single element ranges!
 Reshape with `dim(A) <- c(2,3)`  
 `cbind(a, b, specialname=9:12)` names the third one column  
 Batch dimension for 3D matrices is the third dimension!  
+
+## R data frames
+> Estimated time: 20min  
+> Actual time:  5min
+> Jan. 18, 2021
+
+Reading a csv:  
+```
+( data <- read.table("data.csv",
+                    sep=",",
+                    header=TRUE,
+                    stringsAsFactors = FALSE) )
+```
+
+Remove a row with `data <- data[-2, ]`  
+Add a row with `data <- rbind(data, x)`  
+Access row names with `data$row.names`  
+
