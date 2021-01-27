@@ -44,7 +44,7 @@ RNAseq reads might span introns!
 
 ## GEO Database
 > Estimated time: 10min  
-> Actual time: 7min  
+> Actual time: 40min  
 > Jan. 26, 2021 
 
 GSE18388 has thymus expression of mice flown in space!
@@ -52,4 +52,5 @@ Study on the effect of seasoning in instant noodle: GSE101127
 
 `GEOmetadb.sqlite` is 11.1 GB!  
 
+Make queries adapted from provided examples.  
 Going to claim dataset GSE152418 once sign up opens.
