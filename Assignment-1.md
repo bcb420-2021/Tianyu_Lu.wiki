@@ -1,7 +1,7 @@
 ## Finding a GEO series
 
-> Jan. 26, 2021
-> Time: 2hr
+> Jan. 26, 2021  
+> Time: 2hr  
 > Objective: find an interesting GEO series with good coverage
 
 * Found [GSE115071](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE115071) related to music, but looks like only contains microRNAs :(
@@ -11,10 +11,10 @@
 
 ## Look at the data
 
-> Feb. 8, 2021
-> Estimated time: 2hr
-> Actual time: 30min
-> Objective: read the paper associated with the data
+> Feb. 8, 2021  
+> Estimated time: 2hr  
+> Actual time: 30min  
+> Objective: read the paper associated with the data  
 
 [Associated paper](https://science.sciencemag.org/content/369/6508/1210)
 * Samples from peripheral blood mononuclear cells (T-cells, B-cells, natural killer cells, monocytes, *not* red blood cells)
@@ -24,9 +24,9 @@
 
 ## Normalization methods
 
-> Feb. 8, 2021
-> Estimated time: 2hr
-> Actual time: 
+> Feb. 8, 2021  
+> Estimated time: 2hr  
+> Actual time: 1.5hr  
 > Objective: read provided papers on normalization techniques
 
 [Selecting between-sample RNA-Seq normalization methods from the perspective of their assumptions](https://pubmed.ncbi.nlm.nih.gov/28334202/)
