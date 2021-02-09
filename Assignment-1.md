@@ -36,4 +36,7 @@
    * Just normalizing by library size fails when mRNA/cell is different in each sample (probably the case)
    * Normalization by distribution works well if there is symmetry (same number of upreg and downreg genes)
    * Normalization by testing (instead of picking one reference sample, picks a set of samples that could be non DE using hypothesis testing, then normalize) <-- this sounds most reasonable, can handle more asymmetry
-   * From figure 6, seems that TMM still works decently with asymmetric expression, so we can use that
+   * From figure 6, seems that TMM still works decently with asymmetric expression, so we can use that?
+   * Choice of method depends on definition of differential expression
+      * mRNA/cell: don't use /total counts
+      * mRNA/transcriptome: /total counts work well, can do this if mRNA/cell produces weird results
