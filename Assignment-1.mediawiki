@@ -24,9 +24,9 @@
 
 ## Normalization methods
 
-> Feb. 8, 2021  
+> Feb. 8-9, 2021  
 > Estimated time: 2hr  
-> Actual time: 1.5hr  
+> Actual time:  
 > Objective: read provided papers on normalization techniques
 
 [Selecting between-sample RNA-Seq normalization methods from the perspective of their assumptions](https://pubmed.ncbi.nlm.nih.gov/28334202/)
@@ -40,3 +40,43 @@
    * Choice of method depends on definition of differential expression
       * mRNA/cell: don't use /total counts
       * mRNA/transcriptome: /total counts work well, can do this if mRNA/cell produces weird results
+
+[A scaling normalization method for differential expression analysis of RNA-seq data](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2010-11-3-r25)
+* If there are more genes, or a subset is highly expressed, will take up "sequencer real estate", normalization by counts won't adjust for this
+* M-value: fold change in the observed counts : total reads ratio between two samples
+   * Ah! The lower the A value (absolute intensity) the more fold change you need for a gene to be considered DE
+* What information can you gain from an M vs. A plot?
+* Figure S7: looks like the *weighted* TMM method does reasonably well at estimating factor changes
+
+
+## Second reading of paper for dataset
+![](https://imgur.com/VuN08lr)
+* Actually four groups (healthy, moderate, severe, ICU)
+
+{|
+!width="25%"| Name in paper
+!width="25%"| Long name
+!width="50%"| Biological significance 
+|-
+| IL-6
+| Interleukin-6
+| Produced after infection, but over-production can be inflammatory
+|-
+| TNF
+| Tumor necrosis factor
+| Secreted by macrophages, does what it says
+|-
+| S100A12
+| S100-A12
+| Can bind to calcium, zinc, copper! Activates immune cell response
+|-
+| TNFSF14
+| Tumor necrosis factor ligand superfamily member 14
+| .
+|-
+| OSM
+| Oncostatin-M
+| Growth inhibitor
+|-
+|}
+
