@@ -80,3 +80,12 @@
 |-
 |}
 
+## Data exploration, cleaning data
+
+> Feb. 20, 2021  
+> Estimated time: 2hr  
+> Actual time:  
+> Objective: Go through lecture 4 slides
+
+* Doesn't seem to have duplicate genes
+* Went through normalization procedure with `edgeR` to find out data is already normalized...
