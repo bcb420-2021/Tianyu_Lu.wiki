@@ -26,7 +26,7 @@
 
 > Feb. 8-9, 2021  
 > Estimated time: 2hr  
-> Actual time:  
+> Actual time:  2hr
 > Objective: read provided papers on normalization techniques
 
 [Selecting between-sample RNA-Seq normalization methods from the perspective of their assumptions](https://pubmed.ncbi.nlm.nih.gov/28334202/)
@@ -84,8 +84,18 @@
 
 > Feb. 20, 2021  
 > Estimated time: 2hr  
-> Actual time:  
+> Actual time:  1hr
 > Objective: Go through lecture 4 slides
 
 * Doesn't seem to have duplicate genes
 * Went through normalization procedure with `edgeR` to find out data is already normalized...
+
+## Identifier mapping
+
+> Feb. 22, 2021  
+> Estimated time: 2hr  
+> Actual time:  3hr
+> Objective: Go through lecture 5 slides
+
+* Doesn't seem to have duplicate genes (wrong). But good thing that I looked at duplicate genes *after* filtering out low-counts and unmapped identifiers, only had four HGCN symbols that were mapped from two ENSEMBL IDs.
+* Over 800 genes were mapped to an empty string as the HGNC symbol.
