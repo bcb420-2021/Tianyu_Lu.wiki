@@ -1,4 +1,4 @@
-ClinVar
+== ClinVar ==
 
 + Published, last updated publication in 2018 <ref>Landrum MJ, Lee JM, Benson M, Brown GR, Chao C, Chitipiralla S, Gu B, Hart J, Hoffman D, Jang W, Karapetyan K, Katz K, Liu C, Maddipatla Z, Malheiro A, McDaniel K, Ovetsky M, Riley G, Zhou G, Holmes JB, Kattman BL, Maglott DR. ClinVar: improving access to variant interpretations and supporting evidence. Nucleic Acids Res . 2018 Jan 4. PubMed PMID: 29165669 .</ref>
 
@@ -7,3 +7,6 @@ ClinVar
 + Seems like it's searchable with the human gene names (HGNC identifiers hopefully)
 
 + Gives us phenotypes (of clinical significance) of genes when mutations are present. 
+
+== References ==
+<references />
