@@ -40,7 +40,8 @@ For limma:
 633 pass bonferroni < 0.05  
 
 For edgeR:   
-5067 pass FDR < 0.05
+5067 pass BH < 0.05 (over 25% of all genes)
+747 pass bonferroni < 0.05 (5.7% of all genes) <-- use this one
 
 * p-value threshold:
 * Corrected p-value threshold:
