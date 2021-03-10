@@ -1,8 +1,19 @@
-# Differential gene expression
+## Readings
+> Estimated time: 3hr  
+> Actual time:    
+> Mar. 10, 2021  
+[Toward a gold standard for benchmarking gene set enrichment analysis](https://academic.oup.com/bib/article/22/1/545/5722384)
+* S2.2: interesting way to choose which method of thresholding to use for identifying significantly DE genes, particularly for downstream ORA
+  * Use BH if between 1-25% of genes are DE
+  * Use unadjusted p-values if BH gets less than 1% of genes
+  * Use Bonferroni if BH gives >25% DE genes
+
+
+## Differential gene expression
 
 ### Getting filtered data
 > Estimated time: 1hr  
-> Actual time: 1.5hr
+> Actual time: 1.5hr  
 > Mar. 9, 2021
 * Didn't take `log2` for filtering outliers, after taking `log2`, got 14105 - 13973 = 132 genes removed.
 * Updated remove duplicates code in assignment 1
@@ -15,7 +26,7 @@
 
 ### Get p-values
 > Estimated time: 4hr  
-> Actual time: 1.5hr
+> Actual time: 1.5hr  
 > Mar. 9, 2021
 
 
@@ -36,12 +47,12 @@ For edgeR:
 
 ### Heatmap
 > Estimated time: 1hr  
-> Actual time: 
+> Actual time:   
 > Date
 
 * Make horizontal colour bar for annotating healthy/mild/severe/ICU patients  
 
-# Thresholded over-representation
+## Thresholded over-representation
 
 ### Notes
 NetPath: curated 20 pathway resources, but not updated  
@@ -51,4 +62,4 @@ iRefIndex: protein-protein interactions
 * Method of choice: 
 * Annotation data source: 
 
-# Interpretation
+## Interpretation
