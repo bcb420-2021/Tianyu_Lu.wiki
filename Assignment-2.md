@@ -55,9 +55,9 @@ For edgeR:
 > Mar. 10, 2021
 
 * Make horizontal colour bar for annotating healthy/mild/severe/ICU patients  
-* Patient severity information is embedded in each GSM entry, can't find this in their paper nor supplemental...
+* Patient severity information is embedded in each GSM entry, can't find this in their paper nor supplemental... so do this manually.
 
-| Column name   | Type          | Sex   |
+| Name   | Type          | Sex   |
 | ------------- |---------------| ------|
 |GSM4614985	S145_nCOV001_C| Moderate |M|
 |GSM4614986	S147_nCoV001EUHM-Draw-1| Moderate|F|
