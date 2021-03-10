@@ -1,12 +1,15 @@
 ## Readings
-> Estimated time: 3hr  
-> Actual time:    
+> Estimated time: 1hr  
+> Actual time: 1.5hr   
 > Mar. 10, 2021  
+
 [Toward a gold standard for benchmarking gene set enrichment analysis](https://academic.oup.com/bib/article/22/1/545/5722384)
 * S2.2: interesting way to choose which method of thresholding to use for identifying significantly DE genes, particularly for downstream ORA
   * Use BH if between 1-25% of genes are DE
   * Use unadjusted p-values if BH gets less than 1% of genes
   * Use Bonferroni if BH gives >25% DE genes
+ORA does decently well on ranking phenotypic relevance in the benchmark despite criticisms on its methodology  
+They also recommend using ORA
 
 
 ## Differential gene expression
