@@ -29,6 +29,8 @@ For edgeR:
 * Corrected p-value threshold:
 
 ### Differentially expressed genes as volcano plot
+* Highlight the genes indicated in the original paper
+* Do the same procedure comparing mild to severe/ICU patients
 
 ### Heatmap
 > Estimated time: 1hr  
