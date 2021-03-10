@@ -8,6 +8,7 @@
   * Use BH if between 1-25% of genes are DE
   * Use unadjusted p-values if BH gets less than 1% of genes
   * Use Bonferroni if BH gives >25% DE genes
+
 ORA does decently well on ranking phenotypic relevance in the benchmark despite criticisms on its methodology  
 They also recommend using ORA
 
@@ -51,9 +52,47 @@ For edgeR:
 ### Heatmap
 > Estimated time: 1hr  
 > Actual time:   
-> Date
+> Mar. 10, 2021
 
 * Make horizontal colour bar for annotating healthy/mild/severe/ICU patients  
+* Patient severity information is embedded in each GSM entry, can't find this in their paper nor supplemental...
+
+| Column name   | Type          | Sex   |
+| ------------- |---------------| ------|
+|GSM4614985	S145_nCOV001_C| Moderate |M|
+|GSM4614986	S147_nCoV001EUHM-Draw-1| Moderate|F|
+|GSM4614987	S149_nCoV002EUHM-Draw-2|Severe|M|
+|GSM4614988	S150_nCoV003EUHM-Draw-1|Severe|F|
+|GSM4614989	S151_nCoV004EUHM-Draw-1|ICU|M|
+|GSM4614990	S152_nCoV006EUHM-Draw-1|Severe|M|
+|GSM4614991	S153_nCoV007EUHM-Draw-1|Moderate|F|
+|GSM4614992	S154_nCoV0010EUHM-Draw-1|Severe|F|
+|GSM4614993	S155_nCOV021EUHM|ICU|F|
+|GSM4614994	S156_nCOV024EUHM-Draw-1|Severe|M|
+|GSM4614995	S157_nCOV0029EUHM|Moderate|F|
+|GSM4614996	S175_nCoV024EUHM-Draw-2|ICU|M|
+|GSM4614997	S176_nCoV025EUHM-Draw-1|Severe|F|
+|GSM4614998	S177_nCoV025EUHM-Draw-2|ICU|F|
+|GSM4614999	S178_nCoV028EUHM-Draw-1|Severe|M|
+|GSM4615000	S179_nCoV033EUHM-Draw-1|Severe|M|
+|GSM4615001	S180_nCoV034EUHM-Draw-1|Moderate|F|
+|GSM4615003	S061_257|Healthy|M|
+|GSM4615006	S062_258|Healthy|F|
+|GSM4615008	S063_259|Healthy|F|
+|GSM4615011	S064_260|Healthy|M|
+|GSM4615014	S065_261|Healthy|F|
+|GSM4615016	S066_265|Healthy|M|
+|GSM4615019	S067_270|Healthy|F|
+|GSM4615022	S068_272|Healthy|M|
+|GSM4615025	S069_273|Healthy|F|
+|GSM4615027	S070_279|Healthy|M|
+|GSM4615030	S071_280|Healthy|F|
+|GSM4615032	S181_255|Healthy|M|
+|GSM4615033	S182_SHXA10|Healthy|F|
+|GSM4615034	S183_263|Healthy|F|
+|GSM4615035	S184_SHXA18|Healthy|M|
+|GSM4615036	S185_266|Healthy|F|
+|GSM4615037	S186_SHXA14|Healthy|M|
 
 ## Thresholded over-representation
 
