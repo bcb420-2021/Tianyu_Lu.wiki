@@ -8,22 +8,22 @@ Wiki pathways: allograft rejection
 
 2. How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)  
 
-Reactome: 2326 
-Go biologoical process: 2116  
+Reactome: 2326  
+Go biologoical process: 2116   
 Wiki pathways: 89  
 
 3. How many genes from our query are found in the above genesets?  
 
-Reactome: 427 
-Go biologoical process: 330  
+Reactome: 427  
+Go biologoical process: 330   
 Wiki pathways: 272  
 
 4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?  
 
-Yes results changed! 
-Reactome: cellular response to interferon-gamma 
-Go biologoical process: Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell  
-Wiki pathways: Allograft Rejection  
+Yes results changed!  
+Reactome: cellular response to interferon-gamma  
+Go biologoical process: Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell    
+Wiki pathways: Allograft Rejection   
 
 5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?  
 
