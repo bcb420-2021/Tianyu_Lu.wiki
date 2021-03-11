@@ -49,10 +49,11 @@ For edgeR:
 ### Differentially expressed genes as volcano plot
 * Highlight the genes indicated in the original paper
 * Do the same procedure comparing mild to severe/ICU patients
+* So `pch` actually is the style of the scatter plot markers
 
 ### Heatmap
 > Estimated time: 1hr  
-> Actual time:   
+> Actual time: 1hr  
 > Mar. 10, 2021
 
 * Make horizontal colour bar for annotating healthy/mild/severe/ICU patients  
