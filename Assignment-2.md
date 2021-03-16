@@ -102,8 +102,6 @@ For edgeR:
 NetPath: curated 20 pathway resources, but not updated  
 iRefIndex: protein-protein interactions
 
-
-* Method of choice: 
-* Annotation data source: 
-
 ## Interpretation
+
+Recorded in assignment
